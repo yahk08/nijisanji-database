@@ -2,8 +2,22 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-03T17:07:55.624Z",
+  "checkedAt": "2026-12-04T13:45:42.370Z",
   "news": [
+    {
+      "id": "94d918b145ce0e62",
+      "title": "「にじさんじ ウィンターデート2026ボイス～White Journey～」「にじさんじ ちょっかいボイス」、「ボイスビジュアルカード」2026年12月7日(月)19時より販売決定！",
+      "url": "https://www.nijisanji.jp/news/c9-pj1i_1",
+      "category": "news",
+      "publishedAt": "2026-12-04T09:10:00.000Z"
+    },
+    {
+      "id": "843d21e8ce6930b9",
+      "title": "にじさんじから「Happiness Gifts ～ウィンターデート2026～」グッズが登場！2026年12月7日(月)19時から販売開始！",
+      "url": "https://www.nijisanji.jp/news/i9kert9u7ps",
+      "category": "news",
+      "publishedAt": "2026-12-04T09:00:00.000Z"
+    },
     {
       "id": "3f4eb3941c71dad2",
       "title": "にじさんじから「にじたうんかすたむ おめかしコーデ」が登場！2026年12月3日(木)19時から販売開始！",
@@ -75,20 +89,6 @@
       "publishedAt": "2026-11-24T04:00:00.000Z"
     },
     {
-      "id": "11d0c27e2e7f2b19",
-      "title": "にじさんじ「甘やかし同居ボイス」2026年11月26日(木)18時より発売決定！",
-      "url": "https://www.nijisanji.jp/news/49p7ov77l",
-      "category": "news",
-      "publishedAt": "2026-11-20T03:10:00.000Z"
-    },
-    {
-      "id": "7a2e81e402886715",
-      "title": "「みたらし団 3rd Anniversary」グッズを2026年11月20日(金)18時から販売開始！",
-      "url": "https://www.nijisanji.jp/news/63di5-z1wsw",
-      "category": "news",
-      "publishedAt": "2026-11-19T09:00:00.000Z"
-    },
-    {
       "id": "959b8f8f415ec224",
       "title": "にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜",
       "url": "https://www.nijisanji.jp/events/nijikimi/",
@@ -155,11 +155,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-03T17:07:55.624Z",
+      "checkedAt": "2026-12-04T13:45:42.370Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-03T17:07:55.624Z",
+      "checkedAt": "2026-12-04T13:45:42.370Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
