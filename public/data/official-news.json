@@ -2,8 +2,22 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-06T22:18:35.239Z",
+  "checkedAt": "2026-12-07T12:57:49.516Z",
   "news": [
+    {
+      "id": "fa5ce9144d6c5512",
+      "title": "「フレン・E・ルスタリオ 1st LIVE “smilE” 〜帝国からハッピーをおとどけ〜」グッズがにじさんじオフィシャルストアにて2026年12月8日(火)18時から事前販売開始！",
+      "url": "https://www.nijisanji.jp/news/9y_3lp37stij",
+      "category": "news",
+      "publishedAt": "2026-12-07T09:00:00.000Z"
+    },
+    {
+      "id": "ef6a1e00c6595969",
+      "title": "【にじさんじ】「Happiness Gifts ～ウィンターデート2026～」グッズの発売を記念して、フラッシュプリント広告を2026年12月7日(月)より掲出開始！",
+      "url": "https://www.nijisanji.jp/news/esr11taf8",
+      "category": "news",
+      "publishedAt": "2026-12-07T08:45:00.000Z"
+    },
     {
       "id": "94d918b145ce0e62",
       "title": "「にじさんじ ウィンターデート2026ボイス～White Journey～」「にじさんじ ちょっかいボイス」、「ボイスビジュアルカード」2026年12月7日(月)19時より販売決定！",
@@ -73,20 +87,6 @@
       "url": "https://www.nijisanji.jp/news/29b59eg7m",
       "category": "news",
       "publishedAt": "2026-11-25T02:00:00.000Z"
-    },
-    {
-      "id": "1ef50cd112355cfd",
-      "title": "にじさんじから「にじさんじ ダイカットビジュアルパネルコレクション ここに居るよ。シリーズ第3弾」グッズが登場！2026年11月25日(水)18時から販売開始！",
-      "url": "https://www.nijisanji.jp/news/5fnzoi7fdf",
-      "category": "news",
-      "publishedAt": "2026-11-24T09:00:00.000Z"
-    },
-    {
-      "id": "8c4889513df9be57",
-      "title": "【NIJISANJI EN】BY THE BEAT、3rd Digital Single『hideout』を2026年11月26日(木)に配信リリース決定！",
-      "url": "https://www.nijisanji.jp/news/1xrew4ro2ps",
-      "category": "news",
-      "publishedAt": "2026-11-24T04:00:00.000Z"
     },
     {
       "id": "959b8f8f415ec224",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-06T22:18:35.239Z",
+      "checkedAt": "2026-12-07T12:57:49.516Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-06T22:18:35.239Z",
+      "checkedAt": "2026-12-07T12:57:49.516Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
