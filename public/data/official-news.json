@@ -2,8 +2,22 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-09T16:15:07.637Z",
+  "checkedAt": "2026-12-10T17:54:23.385Z",
   "news": [
+    {
+      "id": "4a809665809cd659",
+      "title": "「ChroNoiR 2nd Live \"Twin King's Gambit\"」グッズをにじさんじオフィシャルストアにて2026年12月11日(金)19時から事前販売開始！",
+      "url": "https://www.nijisanji.jp/news/1dckfa5jqizk",
+      "category": "news",
+      "publishedAt": "2026-12-10T10:30:00.000Z"
+    },
+    {
+      "id": "4117b860b1bd69c4",
+      "title": "にじさんじから「Standard Goods Vol.10」グッズが登場！2026年12月11日(金)17時から販売開始！",
+      "url": "https://www.nijisanji.jp/news/kbuq32lmjtk",
+      "category": "news",
+      "publishedAt": "2026-12-10T08:00:00.000Z"
+    },
     {
       "id": "b5df9e4d2c1a10a7",
       "title": "にじさんじから「YANCHA BUDDIES」グッズを2026年12月10日(木)18時から販売開始！",
@@ -73,20 +87,6 @@
       "url": "https://www.nijisanji.jp/news/i_t4esp8g",
       "category": "news",
       "publishedAt": "2026-12-01T09:00:00.000Z"
-    },
-    {
-      "id": "5e4c4a7090f4cd25",
-      "title": "「にじさんじ FAN CLUB」司賀りこ、獅子堂あかり、白砂あやね、町田ちま、叢雲カゲツ、レオス・ヴィンセント 6名のファンクラブを新規開設！",
-      "url": "https://www.nijisanji.jp/news/95la-wj0mmun",
-      "category": "news",
-      "publishedAt": "2026-12-01T06:00:00.000Z"
-    },
-    {
-      "id": "a5301208b2a64caa",
-      "title": "VTuber / バーチャルライバーグループ「にじさんじ」より、新たに2名がデビュー！本日2026年11月27日(金)より活動開始！",
-      "url": "https://www.nijisanji.jp/news/790ff3u7g",
-      "category": "news",
-      "publishedAt": "2026-11-27T09:00:00.000Z"
     },
     {
       "id": "959b8f8f415ec224",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-09T16:15:07.637Z",
+      "checkedAt": "2026-12-10T17:54:23.385Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-09T16:15:07.637Z",
+      "checkedAt": "2026-12-10T17:54:23.385Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
