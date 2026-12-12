@@ -41,3 +41,18 @@
 .viewer-help{font-size:14px;color:var(--muted);margin:10px 0}
 .portrait-stage{height:calc(100% - 115px);overflow:hidden;display:flex;align-items:center;justify-content:center;touch-action:none;cursor:grab;background:var(--surface-alt);border-radius:12px}
 .portrait-stage:active{cursor:grabbing}.portrait-stage img{max-width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none;transform-origin:center}
+
+/* NIJI_LIVER_DYNAMIC_COLORS_V1 */
+/* Colors are accents only: keep contrast and readability in both themes. */
+.liver-theme{--liver-main:#416dea;--liver-sub:#86a6ff;--liver-tint:color-mix(in srgb,var(--liver-main) 12%,var(--surface));--liver-tint2:color-mix(in srgb,var(--liver-sub) 14%,var(--surface));}
+.liver-theme .profile-hero{position:relative;overflow:hidden;background:linear-gradient(125deg,var(--liver-tint),var(--liver-tint2) 70%,var(--surface));border:1px solid color-mix(in srgb,var(--liver-main) 35%,var(--line));border-radius:20px;padding:16px;}
+.liver-theme .profile-hero:before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--liver-main),var(--liver-sub));}
+.liver-theme .profile-identity h1{color:var(--ink);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--liver-main) 55%,transparent);text-decoration-thickness:3px;text-underline-offset:7px;}
+.liver-theme .fact{border-color:color-mix(in srgb,var(--liver-main) 20%,var(--line));background:linear-gradient(145deg,var(--surface),var(--liver-tint));}
+.liver-theme .fact>span svg,.liver-theme .section-heading>svg{color:var(--liver-main);}
+.liver-theme .section-heading h2,.liver-theme .section>h2{border-left:4px solid var(--liver-main);padding-left:10px;}
+.liver-theme .tabs button.active{background:var(--liver-tint);border-color:var(--liver-main);color:var(--ink);}
+.liver-theme .visual-card:hover,.liver-theme .liver-tag-link:hover{border-color:var(--liver-main);background:var(--liver-tint);}
+.liver-theme .liver-tag-link{display:inline-flex;align-items:center;gap:5px;text-decoration:none;cursor:pointer;}
+.liver-theme .liver-tag-link:focus-visible{outline:3px solid var(--liver-main);outline-offset:2px;}
+@media(max-width:600px){.liver-theme .profile-hero{padding:12px;border-radius:16px;}}
