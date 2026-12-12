@@ -9,6 +9,7 @@ import { Library } from './catalog/Library';
 import { YoutubeFeed } from './YoutubeFeed';
 import { History } from './History';
 import { VisualGallery } from './VisualGallery';
+import { CandidateGallery } from './catalog/CandidateGallery';
 import { MusicList } from './MusicList';
 import { ProfileLinks } from './ProfileLinks';
 import { PortraitViewer } from './PortraitViewer';
@@ -146,6 +147,7 @@ export function Profile({
         tab: 'visual',
         item
       })} />}
+      {tab === 'visual' && !detail?.item && <CandidateGallery liver={liver} candidates={catalog.candidates}/>}
       {tab === 'candidates' && <div className="tab-content"><Library catalog={catalog} person={liver.id} /></div>}
       {tab === 'music' && <MusicList person={liver.id} livers={catalog.livers} liverMusic={liverMusic} musicDetail={detail?.tab === 'music' ? detail.item : null} setMusicDetail={item => setDetail({
         tab: 'music',

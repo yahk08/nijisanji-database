@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, ChevronRight, ExternalLink, Search, Shirt, Mic2 } from 'lucide-react';
 import { dateSort, formatDate, validHttp } from '../format';
-import type { Candidate, CatalogState } from './useCatalog';
+import { fullBodyImages, type Candidate, type CatalogState } from './useCatalog';
 import './library.css';
 import { MusicBrowser } from '../MusicList';
 import { Img } from '../shared';
@@ -20,13 +20,6 @@ function Reference({url, title}: {url: string; title: string}) {
 }
 
 const matchLabels = {name_match:'投稿者名一致', other:'別名義', unverified:'投稿者未照合'};
-
-function fullBodyImages(item: Candidate) {
-  return item.images.filter(({title, url}) =>
-    title.includes('全身画像') &&
-    /^https:\/\/images\.microcms-assets\.io\/[^?#]+\.(?:png|jpe?g|webp)(?:\?|$)/i.test(url)
-  );
-}
 
 function OutfitImage({url, title}: {url: string; title: string}) {
   return <figure className="outfit-preview">

@@ -81,6 +81,21 @@ test('プロフィール・衣装候補の表示と歌ってみた未登録表�
   assert.ok(render(Library,{catalog,covers:true}).includes('まだ登録されていません'));
 });
 
+test('個別ページには本人の全身画像候補を表示し、登録済み画像は重複しない',()=>{
+  const [liver, other] = livers;
+  const url = 'https://images.microcms-assets.io/assets/example/full-body.webp';
+  const candidate = {id:'preview',liverId:liver.id,title:'本人の候補',model:'2D',
+    source:'https://wikiwiki.jp/nijisanji/example',images:[{title:'全身画像',url}]};
+  const catalog = {livers,music:[],candidates:[candidate,{...candidate,id:'other',liverId:other.id,title:'別人の候補'}]};
+  const props = {liver,catalog,preferences:{visualCategories:{}},online:true};
+  const html = render(Profile,props);
+  assert.ok(html.includes('本人の候補') && html.includes(url) && html.includes(candidate.source));
+  assert.ok(!html.includes('別人の候補'));
+  const registered = {...liver,visuals:[{...candidate,id:'registered',title:'登録済み画像',
+    category:'2D',date:null,variants:[],imageUrl:url+'?w=800'}]};
+  assert.ok(!render(Profile,{...props,liver:registered}).includes('本人の候補'));
+});
+
 test('コラボ曲1件が一覧と両者の音楽・活動履歴に反映され、他の人には出ない',()=>{
   const song={title:'テスト用コラボ',participants:livers.slice(0,2).map(l=>l.name),youtubeUrl:'https://youtu.be/abcdefghijk'};
   const {catalog}=buildCatalog(livers,{talents:[]},[song],[]);

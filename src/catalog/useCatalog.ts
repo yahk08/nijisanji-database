@@ -14,6 +14,13 @@ export type Candidate = {
   urls: {title: string; url: string; match: 'name_match' | 'other' | 'unverified'}[];
 };
 
+export function fullBodyImages(item: Candidate) {
+  return item.images.filter(({title, url}) =>
+    title.includes('全身画像') &&
+    /^https:\/\/images\.microcms-assets\.io\/[^?#]+\.(?:png|jpe?g|webp)(?:\?|$)/i.test(url)
+  );
+}
+
 type Catalog = {
   version: 1;
   asOf: string | null;
