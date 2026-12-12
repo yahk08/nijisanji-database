@@ -4,6 +4,7 @@ import { dateSort, formatDate, validHttp } from '../format';
 import type { Candidate, CatalogState } from './useCatalog';
 import './library.css';
 import { MusicBrowser } from '../MusicList';
+import { Img } from '../shared';
 
 export function CollectionLinks() {
   return <div className="collection-links">
@@ -20,13 +21,32 @@ function Reference({url, title}: {url: string; title: string}) {
 
 const matchLabels = {name_match:'投稿者名一致', other:'別名義', unverified:'投稿者未照合'};
 
+function fullBodyImages(item: Candidate) {
+  return item.images.filter(({title, url}) =>
+    title.includes('全身画像') &&
+    /^https:\/\/images\.microcms-assets\.io\/[^?#]+\.(?:png|jpe?g|webp)(?:\?|$)/i.test(url)
+  );
+}
+
+function OutfitImage({url, title}: {url: string; title: string}) {
+  return <figure className="outfit-preview">
+    <a href={url} target="_blank" rel="noreferrer">
+      <Img kind="visual" src={url} alt={title}/>
+    </a>
+    <figcaption>{title}</figcaption>
+  </figure>;
+}
+
 function Sources({item}: {item: Candidate}) {
-  return <div className="record-links">
+  return <>
+    {fullBodyImages(item).map(({url}, i) => <OutfitImage key={i} url={url} title="全身画像候補（構図・衣装との対応は未確認）"/>)}
+    <div className="record-links">
     {item.urls.map((v,i) => <Reference key={i} url={v.url} title={v.title + '（' + matchLabels[v.match] + '）'}/>)}
     {item.images.map((v,i) => <Reference key={i} url={v.url} title={v.title}/>)}
     {item.other && <Reference url={item.other} title="関連資料"/>}
     <Reference url={item.source} title="出典を確認"/>
-  </div>;
+    </div>
+  </>;
 }
 
 type Row = {
@@ -61,6 +81,8 @@ function Outfits({catalog, person}: {
   const [oldest, setOldest] = useState(false);
   const [limit, setLimit] = useState(30);
   const [registered, setRegistered] = useState(false);
+  const [hasImage, setHasImage] = useState(false);
+  const [hasVideo, setHasVideo] = useState(false);
   const {livers, candidates, asOf} = catalog;
   const names = new Map(livers.map(p => [p.id, p.name]));
   const rows: Row[] = registered ? livers.flatMap(p => p.visuals.map(v => ({
@@ -72,6 +94,8 @@ function Outfits({catalog, person}: {
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   const results = rows.filter(row => {
     if ((model && model !== row.model) || (kind && kind !== row.category)) return false;
+    if (hasImage && !(row.candidate ? fullBodyImages(row.candidate).length : row.image)) return false;
+    if (hasVideo && !(row.candidate ? row.candidate.urls.length : row.url)) return false;
     const target = normalize([row.title, ...row.people.map(id => names.get(id))].join(' '));
     return terms.every(t => target.includes(t));
   }).sort((a,b) => dateSort(a.date,b.date,oldest));
@@ -96,6 +120,8 @@ function Outfits({catalog, person}: {
       <label>モデル<select value={model} onChange={e=>{setModel(e.target.value);setLimit(30);}}>
         <option value="">すべて</option><option>2D</option><option>3D</option>
       </select></label>
+      <label><input type="checkbox" checked={hasImage} onChange={e=>{setHasImage(e.target.checked);setLimit(30);}}/> {registered ? '画像あり' : '全身画像候補あり'}</label>
+      <label><input type="checkbox" checked={hasVideo} onChange={e=>{setHasVideo(e.target.checked);setLimit(30);}}/> {registered ? 'お披露目動画あり' : '関連動画あり'}</label>
       <label>種類<select value={kind} onChange={e=>{setKind(e.target.value);setLimit(30);}}>
         <option value="">すべて</option>
         {[...new Set(rows.map(r=>r.category))].map(k=><option key={k}>{k}</option>)}
@@ -112,11 +138,14 @@ function Outfits({catalog, person}: {
           {!person && <span>{r.people.map(id=>names.get(id) || '未登録').join('・')}</span>}
         </span><ChevronRight size={18}/>
       </summary>
-      {r.candidate ? <Sources item={r.candidate}/> : <div className="record-links">
+      {r.candidate ? <Sources item={r.candidate}/> : <>
+        {r.image && validHttp(r.image) && <OutfitImage url={r.image} title={r.title}/>}
+        <div className="record-links">
         {r.url && <Reference url={r.url} title="お披露目動画"/>}
         {r.source && <Reference url={r.source} title="出典"/>}
         {r.image && <Reference url={r.image} title="画像を開く"/>}
-      </div>}
+        </div>
+      </>}
       {!person && <div className="record-links">{r.people.map(id=>names.has(id) &&
         <a key={id} href={'#/liver/' + id}>{names.get(id)}のページへ</a>)}</div>}
     </details>)}

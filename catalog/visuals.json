@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "liverId": "TMP_mito_tsukino",
+    "id": "verified-default-2d",
+    "title": "通常：冬制服",
+    "category": "2D",
+    "kind": "通常衣装",
+    "date": "2018-02-07",
+    "imageUrl": "https://images.microcms-assets.io/assets/08e9ffa2c9d94cf88900071dfa1879e9/59629bad844f4fcaac14ddbfccf2fb97/liver-full-body_Mito_Tsukino.png",
+    "sourceUrl": "https://images.microcms-assets.io/assets/08e9ffa2c9d94cf88900071dfa1879e9/59629bad844f4fcaac14ddbfccf2fb97/liver-full-body_Mito_Tsukino.png"
+  },
+  {
+    "liverId": "TMP_rin_shizuka",
+    "id": "verified-default-2d",
+    "title": "通常：冬制服",
+    "category": "2D",
+    "kind": "通常衣装",
+    "date": "2018-02-08",
+    "imageUrl": "https://images.microcms-assets.io/assets/08e9ffa2c9d94cf88900071dfa1879e9/d777d50a762c406a958485d09220f0b0/liver-full-body_Rin_Shizuka.png",
+    "sourceUrl": "https://images.microcms-assets.io/assets/08e9ffa2c9d94cf88900071dfa1879e9/d777d50a762c406a958485d09220f0b0/liver-full-body_Rin_Shizuka.png"
+  },
+  {
+    "liverId": "TMP_mugi_ienaga",
+    "id": "verified-default-2d",
+    "title": "通常：部屋着",
+    "category": "2D",
+    "kind": "通常衣装",
+    "date": "2018-03-12",
+    "imageUrl": "https://images.microcms-assets.io/assets/08e9ffa2c9d94cf88900071dfa1879e9/d2ab7b340bd74f0fb63817420291827b/liver-full-body_Mugi_Ienaga.png",
+    "sourceUrl": "https://images.microcms-assets.io/assets/08e9ffa2c9d94cf88900071dfa1879e9/d2ab7b340bd74f0fb63817420291827b/liver-full-body_Mugi_Ienaga.png"
+  },
+  {
+    "liverId": "TMP_mito_tsukino",
+    "id": "official-profile-costume2",
+    "title": "公式プロフィールの別衣装",
+    "category": "2D",
+    "kind": "別衣装",
+    "sourceUrl": "https://www.nijisanji.jp/talents/l/mito-tsukino",
+    "imageUrl": "https://images.microcms-assets.io/assets/5694fd90407444338a64d654e407cc0e/e4a28bbdfd5e4989a4b2d8dcfc340d71/liver-full-body_Mito_Tsukino_costume2.png?fm=webp&w=800"
+  },
+  {
+    "liverId": "TMP_mito_tsukino",
+    "id": "sports-3d",
+    "title": "スポーティ衣装",
+    "category": "3D",
+    "kind": "新衣装",
+    "date": "2024-05-03",
+    "revealUrl": "https://www.youtube.com/watch?v=Iw9lo_rz-9M",
+    "sourceUrl": "https://www.youtube.com/watch?v=Iw9lo_rz-9M"
+  },
+  {
+    "liverId": "TMP_sara_hoshikawa",
+    "id": "china-2d",
+    "title": "チャイナ衣装",
+    "category": "2D",
+    "kind": "新衣装",
+    "date": "2026-10-17",
+    "revealUrl": "https://www.youtube.com/watch?v=VYfGulDdQYw",
+    "sourceUrl": "https://www.youtube.com/watch?v=VYfGulDdQYw"
+  }
+]
