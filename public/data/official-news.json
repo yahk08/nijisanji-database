@@ -2,8 +2,15 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-11T19:13:54.447Z",
+  "checkedAt": "2026-12-12T17:54:51.215Z",
   "news": [
+    {
+      "id": "55aca92d900c92f3",
+      "title": "にじさんじがホリデーシーズンを彩る！【#にじサンタを探せ】今年は「カラーハンティング」なクリスマス！東京・渋谷を舞台に2026年12月12日(土)より屋外広告掲出開始！",
+      "url": "https://www.nijisanji.jp/news/3op_veknt_l",
+      "category": "news",
+      "publishedAt": "2026-12-12T02:00:00.000Z"
+    },
     {
       "id": "4a809665809cd659",
       "title": "「ChroNoiR 2nd Live \"Twin King's Gambit\"」グッズをにじさんじオフィシャルストアにて2026年12月11日(金)19時から事前販売開始！",
@@ -82,13 +89,6 @@
       "publishedAt": "2026-12-02T02:30:00.000Z"
     },
     {
-      "id": "f60f0f89c6543914",
-      "title": "にじさんじから「Cozy Bright Holidays」グッズが登場！2026年12月2日(水)18時から販売開始！",
-      "url": "https://www.nijisanji.jp/news/i_t4esp8g",
-      "category": "news",
-      "publishedAt": "2026-12-01T09:00:00.000Z"
-    },
-    {
       "id": "959b8f8f415ec224",
       "title": "にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜",
       "url": "https://www.nijisanji.jp/events/nijikimi/",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-11T19:13:54.447Z",
+      "checkedAt": "2026-12-12T17:54:51.215Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-11T19:13:54.447Z",
+      "checkedAt": "2026-12-12T17:54:51.215Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
