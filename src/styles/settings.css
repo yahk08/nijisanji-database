@@ -1,0 +1,67 @@
+.setting-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 16px 0;
+}
+
+.setting-card h2 {
+  margin: 0 0 18px;
+  font-size: 17px;
+}
+
+.setting-card>p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.setting-row {
+  border-top: 1px solid var(--line);
+  padding: 17px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.setting-row strong,.setting-row small {
+  display: block;
+}
+
+.setting-row small {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.setting-row>div:first-child small {
+  text-align: left;
+  margin-top: 3px;
+}
+
+.theme-toggle {
+  display: flex;
+  background: var(--surface-alt);
+  padding: 4px;
+  border-radius: 9px;
+}
+
+.theme-toggle button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: 0;
+  background: none;
+  border-radius: 7px;
+  padding: 9px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.theme-toggle button.active {
+  background: var(--surface);
+  color: var(--primary);
+}

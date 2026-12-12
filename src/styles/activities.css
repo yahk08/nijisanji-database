@@ -1,0 +1,356 @@
+.tabs-section {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  overflow: hidden;
+  padding: 0;
+}
+
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--line);
+  padding: 8px 13px 0;
+  gap: 9px;
+}
+
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tabs button {
+  padding: 14px 9px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  font-size: 13px;
+  font-weight: 750;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.tabs button.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.tab-content {
+  padding: 20px;
+}
+
+.tab-content h2 {
+  font-size: 17px;
+  margin: 0 0 18px;
+}
+
+.tab-content h3 {
+  font-size: 17px;
+  margin: 16px 0 6px;
+}
+
+.tab-content h4 {
+  font-size: 13px;
+  margin: 17px 0 10px;
+}
+
+.filter-pills {
+  display: flex;
+  gap: 7px;
+  margin-bottom: 16px;
+}
+
+.filter-pills button {
+  background: var(--surface-alt);
+  border: 0;
+  border-radius: 9px;
+  padding: 9px 13px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.filter-pills button.active {
+  background: var(--primary);
+  color: #fff;
+}
+
+:root[data-theme="dark"] .filter-pills button.active {
+  color: #122040;
+}
+
+.visual-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 13px;
+}
+
+.visual-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  text-align: left;
+  overflow: hidden;
+  padding: 0;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+}
+
+.visual-card>div {
+  height: 230px;
+}
+
+.visual-card>strong {
+  font-size: 13px;
+  padding: 11px 10px 3px;
+}
+
+.visual-card>small {
+  font-size: 10px;
+  color: var(--muted);
+  padding: 0 10px 11px;
+}
+
+.small-back {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--primary);
+  font-size: 12px;
+  margin: 5px 0 15px;
+}
+
+.visual-large {
+  position: relative;
+  height: min(70vh,620px);
+  min-height: 360px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.visual-prev,.visual-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+}
+
+.visual-prev {
+  left: 8px;
+}
+
+.visual-next {
+  right: 8px;
+}
+
+.variant-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 10px;
+}
+
+.variant-grid button {
+  padding: 6px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+  overflow: hidden;
+}
+
+.variant-grid button.active {
+  border-color: var(--primary);
+}
+
+.variant-grid .placeholder,.variant-grid .media {
+  height: 87px;
+  border-radius: 8px;
+}
+
+.variant-grid button small {
+  display: block;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.music-large {
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.wide-select {
+  margin-bottom: 8px;
+}
+
+.music-row {
+  margin: 13px 0;
+  background: none;
+  border: 1px solid var(--line);
+  padding: 9px;
+  border-radius: 11px;
+}
+
+.metadata {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 14px;
+  font-size: 13px;
+}
+
+.metadata dt {
+  color: var(--muted);
+}
+
+.metadata dd {
+  margin: 0;
+}
+
+.timeline {
+  border-left: 2px solid var(--line);
+  margin: 12px 0 0 21px;
+}
+
+.timeline-entry {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  color: var(--ink);
+  padding: 0 0 24px 0;
+  text-align: left;
+}
+
+.timeline-icon {
+  display: grid;
+  place-items: center;
+  background: var(--surface-alt);
+  color: var(--primary);
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  border: 3px solid var(--surface);
+  position: relative;
+  left: -21px;
+  flex-shrink: 0;
+  margin-right: -21px;
+}
+
+.timeline-thumbnail {
+  width: clamp(74px, 29%, 116px);
+  flex-shrink: 0;
+  margin-left: -21px;
+  border: 3px solid var(--surface);
+  border-radius: 12px;
+}
+
+.timeline-entry>div:nth-child(2) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  flex: 1;
+}
+
+.timeline-entry small {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.timeline-entry strong {
+  font-size: 13px;
+}
+
+.timeline-entry>svg {
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+/* Visual gallery: show the complete artwork rather than cropping it. */
+
+.visual-card .media-visual,.visual-large .media-visual,.variant-grid .media-visual {
+  object-fit: contain;
+  object-position: center;
+  background: var(--surface-alt);
+}
+
+.visual-classify {
+  padding: 14px;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.visual-classify strong {
+  font-size: 13px;
+}
+
+.visual-classify p {
+  margin: 7px 0 12px;
+}
+
+.visual-classify-buttons {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.visual-classify-buttons button {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 9px 11px;
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.visual-classify-buttons button.active {
+  background: var(--soft);
+  border-color: var(--primary);
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.visual-review-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 8px 0 15px;
+}
+
+.visual-review-options label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.visual-review-options select,.visual-review-options button {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 9px;
+  font-size: 12px;
+}

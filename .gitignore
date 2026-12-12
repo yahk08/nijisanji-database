@@ -8,3 +8,11 @@ dist/
 *.tsbuildinfo
 .profile-backups/
 __pycache__/
+/.birthday-display-backup-*/
+/.manual-excel-backups/
+/.liver-color-backups/
+/.outfit-page-cache/
+/.roster-completion-cache/
+
+/public/data/generated/catalog.json
+/public/data/generated/music-research.json

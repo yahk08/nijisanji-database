@@ -1,0 +1,355 @@
+.hero-search {
+  z-index: 1;
+  position: relative;
+  max-width: 580px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 8px 7px 16px;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 5px 16px #637dbb20;
+  color: #74829d;
+}
+
+.hero-search input {
+  min-width: 0;
+  flex: 1;
+  border: 0;
+  outline: 0;
+  color: #243256;
+  background: none;
+  font-size: 14px;
+}
+
+.hero-search button {
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 10px;
+  background: #5678ec;
+  color: white;
+  display: grid;
+  place-items: center;
+}
+
+.birthday-row {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 12px;
+}
+
+.birthday-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-direction: column;
+  padding: 19px 8px;
+  min-width: 0;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.birthday-card strong {
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.birthday-card span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.birthday-card small {
+  font-size: 11px;
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(140deg,var(--soft),var(--surface-alt));
+  border-radius: 15px;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.liver-cards {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 13px;
+}
+
+.liver-card {
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  color: var(--ink);
+  padding: 0;
+  box-shadow: var(--shadow);
+  min-width: 0;
+  transition: transform .15s,border-color .15s;
+}
+
+.liver-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+}
+
+.liver-card-media {
+  height: 165px;
+  background: var(--surface-alt);
+}
+
+.liver-card-media>.placeholder {
+  height: 100%;
+  border-radius: 0;
+}
+
+.recent-row,.liver-list-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  text-align: left;
+  background: var(--surface);
+  padding: 12px 15px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  color: var(--ink);
+  margin-bottom: 9px;
+}
+
+.recent-row>div:nth-child(2),.liver-list-row>div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+.recent-row strong,.liver-list-row strong {
+  display: block;
+  font-size: 13px;
+}
+
+.recent-row small,.liver-list-row small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.recent-row>svg,.liver-list-row>svg {
+  color: var(--muted);
+}
+
+.page-heading {
+  margin-bottom: 22px;
+}
+
+.page-heading h1 {
+  margin: 8px 0 6px;
+  font-size: 29px;
+  letter-spacing: -.04em;
+}
+
+.page-heading p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.search-field {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 15px;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.search-field input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.filter-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filter-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.filter-row select,.sort-row select,.wide-select {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 11px 30px 11px 12px;
+  color: var(--ink);
+  outline: 0;
+}
+
+.list-controls,.sort-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 12px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.sort-row select {
+  width: auto;
+  max-width: 65%;
+  font-size: 12px;
+  padding: 9px 10px;
+}
+
+.toggle {
+  display: flex;
+  background: var(--surface-alt);
+  border-radius: 10px;
+  padding: 3px;
+}
+
+.toggle button {
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  border-radius: 8px;
+  width: 38px;
+  height: 32px;
+}
+
+.toggle button.selected {
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: var(--shadow);
+}
+
+.list-stack {
+  margin-top: 12px;
+}
+
+/* 公式ストア照合候補：確認済みプロフィールと明確に区別 */
+
+.candidate-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 8px;
+}
+
+.candidate-row {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  padding: 11px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 12px;
+  min-width: 0;
+}
+
+.candidate-row small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+@media(max-width:380px) {
+
+  .candidate-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.news-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.news-feed-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 13px;
+  color: var(--ink);
+}
+
+.news-feed-row small {
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.news-feed-row strong {
+  font-size: 12px;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.news-feed-row svg {
+  flex-shrink: 0;
+  color: var(--primary);
+}
+
+@media(max-width:600px) {
+
+  .news-feed-row {
+    flex-wrap: wrap;
+  }
+
+  .news-feed-row small {
+    width: 100%;
+  }
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.face-card .liver-card-media {
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.face-card img {
+  object-fit: cover;
+  object-position: center;
+}

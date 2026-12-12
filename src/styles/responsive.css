@@ -1,0 +1,118 @@
+@media(max-width:650px) {
+
+  .content {
+    padding: 18px 14px 110px;
+  }
+
+  .topbar-inner {
+    height: 60px;
+    padding: 0 14px;
+  }
+
+  .liver-cards {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 10px;
+  }
+
+  .liver-card-media {
+    height: 150px;
+  }
+
+  .profile-hero {
+    gap: 14px;
+  }
+
+  .portrait {
+    width: 116px;
+    height: 158px;
+    border-radius: 13px;
+  }
+
+  .profile-identity h1 {
+    font-size: 21px;
+  }
+
+  .profile-identity .eyebrow {
+    font-size: 9px;
+  }
+
+  .profile-identity p {
+    font-size: 11px;
+  }
+
+  .fact-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 9px;
+  }
+
+  .fact {
+    padding: 13px;
+  }
+
+  .intro,.youtube-section,.tab-content {
+    padding: 16px;
+  }
+
+  .video-thumb {
+    width: 115px;
+  }
+
+  .birthday-row {
+    gap: 8px;
+  }
+
+  .birthday-card {
+    padding: 13px 5px;
+  }
+
+  .avatar {
+    width: 44px;
+    height: 44px;
+  }
+
+  .tab-content .visual-large {
+    height: 250px;
+  }
+
+  .setting-row {
+    align-items: flex-start;
+  }
+
+  .setting-row small {
+    max-width: 160px;
+  }
+}
+
+@media(min-width:651px) {
+
+  .content {
+    max-width: 940px;
+  }
+
+  .profile-hero {
+    max-width: 750px;
+  }
+}
+
+/* iPhone: notch, home indicator, keyboard zoom and touch targets. */
+
+@media(max-width:650px) {
+
+  input,select {
+    font-size: 16px!important;
+  }
+
+  .icon-button,.social-row a {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .content {
+    padding-bottom: calc(110px + env(safe-area-inset-bottom));
+  }
+
+  .outline-button {
+    min-height: 44px;
+    overflow-wrap: anywhere;
+  }
+}
