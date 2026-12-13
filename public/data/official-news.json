@@ -2,8 +2,15 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-12T17:54:51.215Z",
+  "checkedAt": "2026-12-13T17:16:21.029Z",
   "news": [
+    {
+      "id": "f617152a1c5ac51b",
+      "title": "にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！",
+      "url": "https://www.nijisanji.jp/news/iopyb0_jg99",
+      "category": "news",
+      "publishedAt": "2026-12-13T09:10:00.000Z"
+    },
     {
       "id": "55aca92d900c92f3",
       "title": "にじさんじがホリデーシーズンを彩る！【#にじサンタを探せ】今年は「カラーハンティング」なクリスマス！東京・渋谷を舞台に2026年12月12日(土)より屋外広告掲出開始！",
@@ -82,13 +89,6 @@
       "publishedAt": "2026-12-02T10:00:00.000Z"
     },
     {
-      "id": "4a1dff7255ed6435",
-      "title": "【にじさんじ】フレン・E・ルスタリオ 1st Mini Album『FACETS』本日発売&デジタルリリース開始！フレン・E・ルスタリオ&楽曲クリエイターコメント公開&デジタル配信キャンペーンも開始！",
-      "url": "https://www.nijisanji.jp/news/yc74pinume",
-      "category": "news",
-      "publishedAt": "2026-12-02T02:30:00.000Z"
-    },
-    {
       "id": "959b8f8f415ec224",
       "title": "にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜",
       "url": "https://www.nijisanji.jp/events/nijikimi/",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-12T17:54:51.215Z",
+      "checkedAt": "2026-12-13T17:16:21.029Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-12T17:54:51.215Z",
+      "checkedAt": "2026-12-13T17:16:21.029Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
