@@ -2,8 +2,22 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-13T17:16:21.029Z",
+  "checkedAt": "2026-12-14T18:52:42.438Z",
   "news": [
+    {
+      "id": "c35409ef02ae5f18",
+      "title": "にじさんじから「にじさんじ事件簿～零下の子守歌(ララバイ)～」グッズと朗読ボイスが2026年12月16日(水)21時から販売スタート！",
+      "url": "https://www.nijisanji.jp/news/zx10h0cor3",
+      "category": "news",
+      "publishedAt": "2026-12-14T15:00:00.000Z"
+    },
+    {
+      "id": "1c0af2e808f131e7",
+      "title": "『にじさんじ 8th Anniversary LIVE 「CONCERTO」』がBlu-ray化！2027年3月24日(水)発売決定！",
+      "url": "https://www.nijisanji.jp/news/he2ygqb4f8h",
+      "category": "news",
+      "publishedAt": "2026-12-14T08:00:00.000Z"
+    },
     {
       "id": "f617152a1c5ac51b",
       "title": "にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！",
@@ -73,20 +87,6 @@
       "url": "https://www.nijisanji.jp/news/i9kert9u7ps",
       "category": "news",
       "publishedAt": "2026-12-04T09:00:00.000Z"
-    },
-    {
-      "id": "3f4eb3941c71dad2",
-      "title": "にじさんじから「にじたうんかすたむ おめかしコーデ」が登場！2026年12月3日(木)19時から販売開始！",
-      "url": "https://www.nijisanji.jp/news/m0ce6spa6egv",
-      "category": "news",
-      "publishedAt": "2026-12-02T10:10:00.000Z"
-    },
-    {
-      "id": "2842c26824255dad",
-      "title": "にじさんじから「にじたうん 10ちょうめ」が登場！2026年12月3日(木)19時から販売開始！",
-      "url": "https://www.nijisanji.jp/news/h7iueyt-0jj4",
-      "category": "news",
-      "publishedAt": "2026-12-02T10:00:00.000Z"
     },
     {
       "id": "959b8f8f415ec224",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-13T17:16:21.029Z",
+      "checkedAt": "2026-12-14T18:52:42.438Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-13T17:16:21.029Z",
+      "checkedAt": "2026-12-14T18:52:42.438Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
