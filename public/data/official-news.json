@@ -2,8 +2,15 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-17T09:29:15.246Z",
+  "checkedAt": "2026-12-17T19:37:47.157Z",
   "news": [
+    {
+      "id": "86c00f65bd9470ad",
+      "title": "ROF-MAO EP『RUN IT BACK』2027年3月17日(水)発売！さらに、2027年5月16日(日)に3rdライブをGMOアリーナさいたまで開催決定！",
+      "url": "https://www.nijisanji.jp/news/6zi4drot90d7",
+      "category": "news",
+      "publishedAt": "2026-12-17T12:00:00.000Z"
+    },
     {
       "id": "c35409ef02ae5f18",
       "title": "にじさんじから「にじさんじ事件簿～零下の子守歌(ララバイ)～」グッズと朗読ボイスが2026年12月16日(水)21時から販売スタート！",
@@ -82,13 +89,6 @@
       "publishedAt": "2026-12-04T09:10:00.000Z"
     },
     {
-      "id": "843d21e8ce6930b9",
-      "title": "にじさんじから「Happiness Gifts ～ウィンターデート2026～」グッズが登場！2026年12月7日(月)19時から販売開始！",
-      "url": "https://www.nijisanji.jp/news/i9kert9u7ps",
-      "category": "news",
-      "publishedAt": "2026-12-04T09:00:00.000Z"
-    },
-    {
       "id": "959b8f8f415ec224",
       "title": "にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜",
       "url": "https://www.nijisanji.jp/events/nijikimi/",
@@ -159,15 +159,23 @@
       "category": "event",
       "publishedAt": null,
       "displayDate": "2027年5月15日(土)"
+    },
+    {
+      "id": "9103ef1d1e78ba63",
+      "title": "ROF-MAO 3rd LIVE - TRI Λll IN",
+      "url": "https://www.nijisanji.jp/events/rof-mao_3rdlive/",
+      "category": "event",
+      "publishedAt": null,
+      "displayDate": "2027年5月16日(日)"
     }
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-17T09:29:15.246Z",
+      "checkedAt": "2026-12-17T19:37:47.157Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-17T09:29:15.246Z",
+      "checkedAt": "2026-12-17T19:37:47.157Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
