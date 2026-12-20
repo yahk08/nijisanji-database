@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-20T09:10:30.246Z",
+  "checkedAt": "2026-12-20T19:10:14.616Z",
   "news": [
     {
       "id": "86c00f65bd9470ad",
@@ -89,14 +89,6 @@
       "publishedAt": "2026-12-04T09:10:00.000Z"
     },
     {
-      "id": "959b8f8f415ec224",
-      "title": "にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜",
-      "url": "https://www.nijisanji.jp/events/nijikimi/",
-      "category": "event",
-      "publishedAt": null,
-      "displayDate": "2026年12月19日(土)・20日(日)"
-    },
-    {
       "id": "94d89c362b26e5b1",
       "title": "にじさんじ学院24時 最強クラス決定戦 IN 体育祭",
       "url": "https://www.nijisanji.jp/events/2026-2027/",
@@ -171,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-20T09:10:30.246Z",
+      "checkedAt": "2026-12-20T19:10:14.616Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-20T09:10:30.246Z",
+      "checkedAt": "2026-12-20T19:10:14.616Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
