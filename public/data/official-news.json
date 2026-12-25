@@ -2,8 +2,15 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-24T20:31:06.529Z",
+  "checkedAt": "2026-12-25T10:04:28.005Z",
   "news": [
+    {
+      "id": "3c3d1aa01a9da66f",
+      "title": "ChroNoiR ニューシングルのタイトルが「白夜城」に決定！ジャケット写真、収録内容、店舗別オリジナル特典デザインを一挙公開！",
+      "url": "https://www.nijisanji.jp/news/i-ms9ke3lj",
+      "category": "news",
+      "publishedAt": "2026-12-25T07:00:00.000Z"
+    },
     {
       "id": "86c00f65bd9470ad",
       "title": "ROF-MAO EP『RUN IT BACK』2027年3月17日(水)発売！さらに、2027年5月16日(日)に3rdライブをGMOアリーナさいたまで開催決定！",
@@ -82,13 +89,6 @@
       "publishedAt": "2026-12-07T08:45:00.000Z"
     },
     {
-      "id": "94d918b145ce0e62",
-      "title": "「にじさんじ ウィンターデート2026ボイス～White Journey～」「にじさんじ ちょっかいボイス」、「ボイスビジュアルカード」2026年12月7日(月)19時より販売決定！",
-      "url": "https://www.nijisanji.jp/news/c9-pj1i_1",
-      "category": "news",
-      "publishedAt": "2026-12-04T09:10:00.000Z"
-    },
-    {
       "id": "94d89c362b26e5b1",
       "title": "にじさんじ学院24時 最強クラス決定戦 IN 体育祭",
       "url": "https://www.nijisanji.jp/events/2026-2027/",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-24T20:31:06.529Z",
+      "checkedAt": "2026-12-25T10:04:28.005Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-24T20:31:06.529Z",
+      "checkedAt": "2026-12-25T10:04:28.005Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
