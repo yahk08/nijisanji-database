@@ -2,8 +2,22 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-25T20:27:52.103Z",
+  "checkedAt": "2026-12-26T09:37:12.888Z",
   "news": [
+    {
+      "id": "fab5f51bbb3fc7ac",
+      "title": "にじさんじから「開運!?Oriens福袋 2027」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
+      "url": "https://www.nijisanji.jp/news/m0agmr59q0",
+      "category": "news",
+      "publishedAt": "2026-12-26T03:00:00.000Z"
+    },
+    {
+      "id": "9bf0db07ef8b849d",
+      "title": "にじさんじから「にじいろクローゼット もこもこスタイル」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
+      "url": "https://www.nijisanji.jp/news/7wl4w2qq-w",
+      "category": "news",
+      "publishedAt": "2026-12-26T03:00:00.000Z"
+    },
     {
       "id": "3c3d1aa01a9da66f",
       "title": "ChroNoiR ニューシングルのタイトルが「白夜城」に決定！ジャケット写真、収録内容、店舗別オリジナル特典デザインを一挙公開！",
@@ -73,20 +87,6 @@
       "url": "https://www.nijisanji.jp/news/zc6ll8fiifd7",
       "category": "news",
       "publishedAt": "2026-12-08T08:00:00.000Z"
-    },
-    {
-      "id": "fa5ce9144d6c5512",
-      "title": "「フレン・E・ルスタリオ 1st LIVE “smilE” 〜帝国からハッピーをおとどけ〜」グッズがにじさんじオフィシャルストアにて2026年12月8日(火)18時から事前販売開始！",
-      "url": "https://www.nijisanji.jp/news/9y_3lp37stij",
-      "category": "news",
-      "publishedAt": "2026-12-07T09:00:00.000Z"
-    },
-    {
-      "id": "ef6a1e00c6595969",
-      "title": "【にじさんじ】「Happiness Gifts ～ウィンターデート2026～」グッズの発売を記念して、フラッシュプリント広告を2026年12月7日(月)より掲出開始！",
-      "url": "https://www.nijisanji.jp/news/esr11taf8",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:45:00.000Z"
     },
     {
       "id": "94d89c362b26e5b1",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-25T20:27:52.103Z",
+      "checkedAt": "2026-12-26T09:37:12.888Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-25T20:27:52.103Z",
+      "checkedAt": "2026-12-26T09:37:12.888Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
