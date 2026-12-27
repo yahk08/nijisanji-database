@@ -2,8 +2,22 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-26T19:19:48.122Z",
+  "checkedAt": "2026-12-27T09:58:31.847Z",
   "news": [
+    {
+      "id": "41cd2fc3c739501d",
+      "title": "にじさんじから「にじたうん 11ちょうめ」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
+      "url": "https://www.nijisanji.jp/news/cl102gea0",
+      "category": "news",
+      "publishedAt": "2026-12-27T03:00:00.000Z"
+    },
+    {
+      "id": "5de452ef449bfa2f",
+      "title": "【特別広告：冬のおともににじさんじ】出会えたらラッキー！東京・大阪のタクシー車窓＆渋谷マークシティ ランタンディスプレイに「にじたうん 1ちょうめ」が2026年12月27日(日)より順次登場！",
+      "url": "https://www.nijisanji.jp/news/1vt41i9p-2",
+      "category": "news",
+      "publishedAt": "2026-12-27T01:00:00.000Z"
+    },
     {
       "id": "fab5f51bbb3fc7ac",
       "title": "にじさんじから「開運!?Oriens福袋 2027」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
@@ -73,20 +87,6 @@
       "url": "https://www.nijisanji.jp/news/kbuq32lmjtk",
       "category": "news",
       "publishedAt": "2026-12-10T08:00:00.000Z"
-    },
-    {
-      "id": "b5df9e4d2c1a10a7",
-      "title": "にじさんじから「YANCHA BUDDIES」グッズを2026年12月10日(木)18時から販売開始！",
-      "url": "https://www.nijisanji.jp/news/dqu-kz12v",
-      "category": "news",
-      "publishedAt": "2026-12-09T09:00:00.000Z"
-    },
-    {
-      "id": "bf923159b3ba9fa4",
-      "title": "星川サラ 2nd LIVE「星くず Shining Day-きみと紡ぐ星の軌跡-」グッズをにじさんじオフィシャルストアにて2026年12月9日(水)18時から事前販売開始！",
-      "url": "https://www.nijisanji.jp/news/zc6ll8fiifd7",
-      "category": "news",
-      "publishedAt": "2026-12-08T08:00:00.000Z"
     },
     {
       "id": "94d89c362b26e5b1",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-26T19:19:48.122Z",
+      "checkedAt": "2026-12-27T09:58:31.847Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-26T19:19:48.122Z",
+      "checkedAt": "2026-12-27T09:58:31.847Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
