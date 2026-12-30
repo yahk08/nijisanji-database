@@ -2,8 +2,22 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-29T21:46:16.654Z",
+  "checkedAt": "2026-12-30T10:28:28.557Z",
   "news": [
+    {
+      "id": "d86543e4aaaf3493",
+      "title": "にじさんじより新年の幕開けを彩る新グッズが2027年1月1日(金・祝)12時より発売！期間限定で送料負担キャンペーンも同時開催！",
+      "url": "https://www.nijisanji.jp/news/bmoqcsa_s",
+      "category": "news",
+      "publishedAt": "2026-12-30T03:10:00.000Z"
+    },
+    {
+      "id": "60e05ee0b12f0dac",
+      "title": "にじさんじから「Rou＆Sho - Dual Edge -」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
+      "url": "https://www.nijisanji.jp/news/bjgmd_dl7-a",
+      "category": "news",
+      "publishedAt": "2026-12-30T03:00:00.000Z"
+    },
     {
       "id": "f901034fb7421e4d",
       "title": "にじさんじから「MAIMOTO＆RIKIICHI -Imaginary Day Off-」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
@@ -73,20 +87,6 @@
       "url": "https://www.nijisanji.jp/news/zx10h0cor3",
       "category": "news",
       "publishedAt": "2026-12-14T15:00:00.000Z"
-    },
-    {
-      "id": "1c0af2e808f131e7",
-      "title": "『にじさんじ 8th Anniversary LIVE 「CONCERTO」』がBlu-ray化！2027年3月24日(水)発売決定！",
-      "url": "https://www.nijisanji.jp/news/he2ygqb4f8h",
-      "category": "news",
-      "publishedAt": "2026-12-14T08:00:00.000Z"
-    },
-    {
-      "id": "f617152a1c5ac51b",
-      "title": "にじさんじから「Cookie Palette」グッズが登場！2026年12月14日(月)18時から販売開始！",
-      "url": "https://www.nijisanji.jp/news/iopyb0_jg99",
-      "category": "news",
-      "publishedAt": "2026-12-13T09:10:00.000Z"
     },
     {
       "id": "94d89c362b26e5b1",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-29T21:46:16.654Z",
+      "checkedAt": "2026-12-30T10:28:28.557Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-29T21:46:16.654Z",
+      "checkedAt": "2026-12-30T10:28:28.557Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
