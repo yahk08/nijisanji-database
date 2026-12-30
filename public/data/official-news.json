@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-30T10:28:28.557Z",
+  "checkedAt": "2026-12-30T21:09:11.633Z",
   "news": [
     {
       "id": "d86543e4aaaf3493",
@@ -163,11 +163,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-30T10:28:28.557Z",
+      "checkedAt": "2026-12-30T21:09:11.633Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-30T10:28:28.557Z",
+      "checkedAt": "2026-12-30T21:09:11.633Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
