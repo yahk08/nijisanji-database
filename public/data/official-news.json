@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://www.nijisanji.jp/news",
   "eventSource": "https://www.nijisanji.jp/events",
-  "checkedAt": "2026-12-31T10:27:31.889Z",
+  "checkedAt": "2026-12-31T21:16:01.559Z",
   "news": [
     {
       "id": "16d9a526e39b463d",
@@ -89,14 +89,6 @@
       "publishedAt": "2026-12-17T12:00:00.000Z"
     },
     {
-      "id": "94d89c362b26e5b1",
-      "title": "にじさんじ学院24時 最強クラス決定戦 IN 体育祭",
-      "url": "https://www.nijisanji.jp/events/2026-2027/",
-      "category": "event",
-      "publishedAt": null,
-      "displayDate": "2026年12月31日(木)・2027年1月1日(金)"
-    },
-    {
       "id": "f6a2b481b1e04b91",
       "title": "劇場版 七次元生徒会！ 〜ずっと一緒大作戦！〜",
       "url": "https://www.nijisanji.jp/events/seitokai_07_daisakusen",
@@ -163,11 +155,11 @@
   ],
   "feeds": {
     "news": {
-      "checkedAt": "2026-12-31T10:27:31.889Z",
+      "checkedAt": "2026-12-31T21:16:01.559Z",
       "source": "https://www.nijisanji.jp/news"
     },
     "event": {
-      "checkedAt": "2026-12-31T10:27:31.889Z",
+      "checkedAt": "2026-12-31T21:16:01.559Z",
       "source": "https://www.nijisanji.jp/events"
     }
   }
